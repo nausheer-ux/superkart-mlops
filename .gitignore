@@ -1,0 +1,4 @@
+mlruns/
+superkart_project/splits/
+__pycache__/
+*.pyc
